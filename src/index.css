@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #183C2E;
+  --color-botanical: #456B48;
+  --color-sage: #A6B58B;
+  --color-cream: #F2EBDD;
+  --color-coffee: #754B35;
+  --color-offwhite: #FAF8F1;
+  --color-espresso: #2B1B12;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  background-color: #F2EBDD;
+  color: #183C2E;
+  font-family: var(--font-sans);
+}
+
+html {
+  scroll-behavior: auto;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background-color: #F2EBDD;
+  color: #183C2E;
+  overflow-x: clip;
+}
+
+/* Editorial grain texture overlay (ultra-subtle tactile paper feel) */
+.paper-grain {
+  background-image: radial-gradient(rgba(24, 60, 46, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F2EBDD;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #A6B58B;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #456B48;
+}
+
+/* Utility for editorial display headings */
+.font-editorial {
+  font-family: var(--font-serif);
+  letter-spacing: -0.02em;
+}
+
+/* Clip mask helper for GSAP line reveals */
+.reveal-line-wrap {
+  overflow: hidden;
+  display: block;
+}
+
+.reveal-line-inner {
+  display: block;
+  will-change: transform, opacity;
+}
