@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { CheckCircle2, Minus, Plus, ShoppingBag, Trash2, X } from 'lucide-react'
 import { MENU_ITEMS } from '../data/coffeeData'

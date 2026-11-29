@@ -1,5 +1,3 @@
-import React from 'react'
-
 export function BrandMark({ className = 'w-9 h-9', dark = true }: { className?: string; dark?: boolean }) {
   const leafColor = dark ? '#456B48' : '#A6B58B'
   const beanColor = dark ? '#754B35' : '#FAF8F1'
